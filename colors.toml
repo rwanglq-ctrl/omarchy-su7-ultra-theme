@@ -1,0 +1,31 @@
+# SU7 Ultra·日 Light — 晴空山色为底、车身黄深化为强调、拉花蓝点缀。
+mode = "light"
+accent = "#9C7A14"
+selection = "#F0E4B8"
+muted = "#8A8D94"
+
+background = "#EDEFF2"
+dark_background = "#E2E5EA"
+darker_background = "#D5D9E0"
+lighter_background = "#F7F8FA"
+
+foreground = "#22252B"
+dark_foreground = "#6E737D"
+light_foreground = "#3C414A"
+bright_foreground = "#101318"
+
+red = "#B0453A"
+yellow = "#9C7A14"
+orange = "#B2691F"
+green = "#2F6B4F"
+cyan = "#2A6480"
+blue = "#2F5488"
+magenta = "#7A4468"
+brown = "#6E5A38"
+
+bright_red = "#C2564A"
+bright_yellow = "#AD8617"
+bright_green = "#357657"
+bright_cyan = "#2F7191"
+bright_blue = "#35609B"
+bright_magenta = "#8A4E76"
